@@ -1,6 +1,4 @@
-import { PrismaClient } from "@prisma/client";
-const prisma = new PrismaClient();
-
+import prisma from "../../prisma/prismaClient.js";
 const MapService = {
   getAll: async () => {
     const maps = await prisma.map.findMany();

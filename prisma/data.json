@@ -24,7 +24,6 @@
       "name": "classée"
     }
   ],
-
   "side": [
     {
       "name": "attaque"
@@ -34,7 +33,6 @@
     }
   ],
   "maps": [
-   
     {
       "name": "Border",
       "nameFr": "FRONTIÈRE",
@@ -111,9 +109,9 @@
       "url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/5GfAQ3pXCJnDqiqaDH3Zic/db1722cd699bb864ee8f7b0db951b0c3/r6-maps-coastline.jpg"
     },
     {
-      "name": "Stadium 2020",
-      "nameFr": "STADE 2020",
-      "url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/4QoneYZ2YonTyI3EcHlEmf/8fbc7c4cef551da319206536ff43ee83/stadiumB_keyart.jpg"
+      "name": "Stadium Alpha",
+      "nameFr": "STADE ALPHA",
+      "url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/5qBxMX7q55gUPGV8tE7dRg/ec665688073e2a08029ff6da4ff04045/R6S_Stadium_Alpha_thumbnail.jpg"
     },
     {
       "name": "Stadium Bravo",
@@ -154,10 +152,23 @@
       "name": "Presidential Plane",
       "nameFr": "AVION PRÉSIDENTIEL",
       "url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/3YSN2V0HWsddcQq82Iqihn/d3e03012e8909be26f8274b7f9b3bf19/r6-maps-plane.jpg"
+    },
+    {
+      "name": "Bank",
+      "nameFr": "BANQUE",
+      "url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6ilgtuzucX7hEu2MvjhRtp/c7c7e63cff53c8b2192fdec68a736619/R6S_Maps_Bank_EXT.jpg"
+    },
+    {
+      "name": "Calypso Casino",
+      "nameFr": "CASINO CALYPSO",
+      "url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/3Q3GWe0iPQ15DhqgukvMkR/6ab28980dfa75673087df15ad4568489/R6S_Maps_CalypsoCasino_Background.png"
+    },
+    {
+      "name": "Close Quarter",
+      "nameFr": "CLOSE QUARTER",
+      "url": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6u3cuepKWT8IFdaGznfc3k/d470334bddf5d6313c15879cde524615/r6s_maps_closequarters.jpg"
     }
-   
   ],
-
   "operator__bak": [
     {
       "name": "Sledge",
@@ -990,6 +1001,24 @@
       "team": "défense",
       "icon": "https://static.wikia.nocookie.net/rainbowsix/images/8/8d/DENARI_ICON_HIGH_RES.png",
       "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/2wBnvKJ86B3QLgkDvGU9Xo/899f89a04b25fd6a7a88b99e53f606fa/r6s-operators-list-denari__2_.png"
+    },
+    {
+      "name": "Striker",
+      "team": "attaque",
+      "icon": "https://static.wikia.nocookie.net/rainbowsix/images/1/13/Striker_Icon.png",
+      "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/4efdFybEQIMHeYByKJ5yPB/98ac1b2c27da72694b525b4424aab613/r6s-operator-striker.png"
+    },
+    {
+      "name": "Solid Snake",
+      "team": "attaque",
+      "icon": "https://static.wikia.nocookie.net/rainbowsix/images/7/71/SOLID_SNAKE_ICON_HIGH_RES.webp",
+      "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/14s4oSyeat1seTsWpQ5g86/c252e34b3aa0e15358cad9aa907d4f8f/r6s-operator-solidsnake.png"
+    },
+    {
+      "name": "Noor",
+      "team": "défense",
+      "icon": "https://static.wikia.nocookie.net/rainbowsix/images/7/70/NOOR_ICON_HIGH_RES.webp",
+      "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/1STehR7C0Oqrcg3Vq4kCHK/4b3f6af650dad93057129de3866a73ac/r6s-operator-noor.png"
     }
   ]
 }

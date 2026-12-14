@@ -1,6 +1,4 @@
-import { PrismaClient } from "@prisma/client";
-const prisma = new PrismaClient();
-
+import prisma from "../../prisma/prismaClient.js";
 const GameService = {
   /**
    * Crée une nouvelle partie et définit le joueur comme actif
@@ -185,7 +183,13 @@ const GameService = {
         overtime: true,
         roundNumber: true,
         isFinished: true,
-        rounds: true,
+        rounds: {
+          orderBy: { roundNumber: "asc" },
+          include: {
+            side: { select: { id: true, name: true, label: true } },
+            operator: { select: { id: true, name: true, icon: true, image: true } },
+          },
+        },
         map: true,
         mode: true,
       },

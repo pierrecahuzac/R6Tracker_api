@@ -1,7 +1,4 @@
-import  { PrismaClient } from "@prisma/client";
-
-const prisma = new PrismaClient();
-
+import prisma from "../prisma/prismaClient.js";
 import datas from "./data.json" with { type: "json" };
 
 const seedDB = async () => {
@@ -50,6 +47,19 @@ const seedDB = async () => {
   }
 
   // Création des cartes
+  // Cas d'une base existante : "Stadium 2020" a été renommé "Stadium Alpha"
+  // par Ubisoft. On met à jour la ligne existante (id conservé) pour que le
+  // seed reste idempotent et que l'url de "Stadium Bravo" soit libérée
+  // (contrainte d'unicité sur url).
+  await prisma.map.updateMany({
+    where: { name: "Stadium 2020" },
+    data: {
+      name: "Stadium Alpha",
+      nameFr: "STADE ALPHA",
+      url: "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/5qBxMX7q55gUPGV8tE7dRg/ec665688073e2a08029ff6da4ff04045/R6S_Stadium_Alpha_thumbnail.jpg",
+    },
+  });
+
   await prisma.map.createMany({
     data: datas.maps,
     skipDuplicates: true,
