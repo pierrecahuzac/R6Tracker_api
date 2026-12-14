@@ -1,8 +1,6 @@
 import RoundService from './service.js';
 import { respondSuccess, respondError } from '../utils/responseHandler.js';
-import { PrismaClient } from "@prisma/client";
-const prisma = new PrismaClient();
-
+import prisma from "../../prisma/prismaClient.js";
 const RoundController = {
   create: async (req, res) => {
     const sideChoosen = req.body.sideChoosen;

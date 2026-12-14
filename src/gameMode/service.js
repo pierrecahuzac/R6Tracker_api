@@ -1,6 +1,4 @@
-import { PrismaClient } from "@prisma/client";
-const prisma = new PrismaClient();
-
+import prisma from "../../prisma/prismaClient.js";
 const GameModeService = {
   getAll: async () => {
     const gameModes = await prisma.gameMode.findMany({
